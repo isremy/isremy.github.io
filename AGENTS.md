@@ -57,8 +57,23 @@ Use `col-sm-3 abbr` for the left column (venue badge + preview figure) and `col-
 - **Static hero figures:** Save under `assets/img/publication_preview/` as WebP (or JPG), resized to ~800px wide for crisp Retina display and small file size.
 - **Animated/video hero figures:** Save under `assets/video/` as web-optimized H.264 MP4 (~800px wide, 30 fps, `-movflags +faststart`, muted) with a matching poster image in `assets/img/publication_preview/`.
 
+## Blog Workflow & Cell-Markdown Format
+
+- **Live pages:** `blog/index.html` ("Essays and opinions", lists published posts from `blog/posts.json` most-recent-first) and `blog/post.html` (renders `blog/posts/<slug>.md` using `blog/blog.js` + MathJax v3).
+- **Local Cell Editor:** Run `python3 scripts/blog_studio.py` to launch the Noctua-style cell editor at `http://127.0.0.1:8000/editor` (uses the exact same `blog/blog.js`, `blog/blog.css`, `assets/css/main.css`, and MathJax v3 renderer as the live site).
+- **Post format (`blog/posts/<slug>.md`):**
+  - YAML frontmatter: `title`, `date` (`YYYY-MM-DD`), `summary`, `tags`, `packages` (MathJax v3 TeX packages like `physics`, `mathtools`, `boldsymbol`, `cancel`, `mhchem`, `braket`, `color`, `empheq`, `upgreek`, `cases`), `draft` (`true`/`false`), and `preamble` (`\usepackage{...}`, `\newcommand`, `\DeclareMathOperator`).
+  - Cells separated by `<!-- cell -->` (plain Markdown without separators also renders cleanly).
+  - Supports inline `$...$` / `\(...\)`, display `$$...$$` / `\[...\]`, numbered `\begin{equation}\label{...}`, `\eqref{...}`, and Noctua-style `\begin{theorem}...\end{theorem}` / `lemma` / `definition` / `proposition` / `remark` / `proof`.
+  - **Media:** Images & GIFs via `![Caption](media/<slug>/img.png)`, HTML5 videos via `![Caption | autoplay loop muted](media/<slug>/clip.mp4)`, Noctua-style `\includegraphics[width=80%]{...}` / `\includevideo{...}`, or standalone YouTube URLs.
+- **Syncing manifest:** Saving in Blog Studio (or running `python3 scripts/blog_studio.py --sync`) automatically updates `blog/posts.json` (newest first, excluding `draft: true`) and `sitemap.xml`.
+
+## Theme Toggle
+
+- `assets/js/theme.js` is a **two-state light/dark toggle** (no intermediate `system` / `ti-sun-moon` state). Keep only `#light-toggle-dark` and `#light-toggle-light` inside `#light-toggle` on every page.
+
 ## SEO & Sitemap Checklist
 
-- Keep `robots.txt` multi-line (with `Disallow: /blog/` until real blog posts are published).
-- Update `<lastmod>` in `sitemap.xml` when making substantial updates to `/` or `/publications/` (and add new pages if launched).
+- Keep `robots.txt` multi-line with `Disallow: /scripts/` and `Sitemap: https://isremy.github.io/sitemap.xml`.
+- Update `<lastmod>` in `sitemap.xml` when making substantial updates (or run `python3 scripts/blog_studio.py --sync`).
 - Keep `<meta name="google-site-verification" ...>` and the Schema.org `Person` JSON-LD block in `index.html`.

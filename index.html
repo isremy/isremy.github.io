@@ -66,9 +66,9 @@
   <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> 
   <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> 
   <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A7%A9&lt;/text&gt;&lt;/svg&gt;"> 
-  <link rel="stylesheet" href="/assets/css/main.css?v=20261208"> 
+  <link rel="stylesheet" href="/assets/css/main.css?v=20261208b"> 
   <link rel="canonical" href="https://isremy.github.io/"> 
-  <script src="/assets/js/theme.js?9a0c749ec5240d9cda97bc72359a72c0"></script> 
+  <script src="/assets/js/theme.js?v=20261208b"></script> 
   <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> 
   <script>initTheme();</script> 
 </head> 
@@ -89,13 +89,17 @@
                 <span class="sr-only">(current)</span> 
               </a> 
             </li> 
-            <!-- <li class="nav-item "> <a class="nav-link" href="/blog/">blog </a> 
-            </li>  -->
+            <li class="nav-item "> 
+              <a class="nav-link" href="/blog/">blog</a> 
+            </li> 
             <li class="nav-item "> 
               <a class="nav-link" href="/publications/">publications</a> 
             </li> 
             <li class="toggle-container">
-              <button id="light-toggle" title="Change theme"> <i class="ti ti-sun-moon" id="light-toggle-system"></i> <i class="ti ti-moon-filled" id="light-toggle-dark"></i> <i class="ti ti-sun-filled" id="light-toggle-light"></i> </button>
+              <button id="light-toggle" title="Toggle light/dark mode" aria-label="Toggle light/dark mode">
+                <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
+                <i class="ti ti-sun-filled" id="light-toggle-light"></i>
+              </button>
             </li>
           </ul> 
         </div> 

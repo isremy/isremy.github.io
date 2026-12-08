@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /blog/
+Disallow: /scripts/
 
 Sitemap: https://isremy.github.io/sitemap.xml

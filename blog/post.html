@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Blog | Isaac Remy</title>
+    <meta name="author" content="Isaac Remy">
+    <meta name="description" content="Essays and opinions by Isaac Remy.">
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css?a4b3f509e79c54a512b890d73235ef04">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/css/mdb.min.css" integrity="sha256-jpjYvU3G3N6nrrBwXJoVEYI/0zw8htfFnhT9ljN3JJw=" crossorigin="anonymous">
+    <link defer rel="stylesheet" href="/assets/css/academicons.min.css?f0b7046b84e425c55f3463ac249818f5">
+    <link defer rel="stylesheet" href="/assets/css/scholar-icons.css?62b2ac103a88034e6882a5be5f3e2772">
+    <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap">
+    <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light">
+    <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A7%A9&lt;/text&gt;&lt;/svg&gt;">
+    <link rel="stylesheet" href="/assets/css/main.css?v=20261208b">
+    <link rel="stylesheet" href="/blog/blog.css?v=20261208b">
+    <script src="/assets/js/theme.js?v=20261208b"></script>
+    <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
+    <script>initTheme();</script>
+    <script>
+      window.MathJax = {
+        loader: { load: ['[tex]/ams', '[tex]/require', '[tex]/newcommand', '[tex]/configmacros', '[tex]/tagformat', '[tex]/noerrors', '[tex]/noundefined'] },
+        tex: {
+          inlineMath: [['$', '$'], ['\\(', '\\)']],
+          displayMath: [['$$', '$$'], ['\\[', '\\]']],
+          processEscapes: true,
+          processEnvironments: true,
+          tags: 'ams',
+          packages: { '[+]': ['ams', 'require', 'newcommand', 'configmacros', 'tagformat', 'noerrors', 'noundefined'] }
+        },
+        options: {
+          skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+        },
+        startup: {
+          typeset: false
+        }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/gh/highlightjs/cdn-release@11/build/highlight.min.js"></script>
+  </head>
+  <body class="fixed-top-nav ">
+    <header>
+      <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation">
+        <div class="container">
+          <a class="navbar-brand title font-weight-lighter" href="/">Isaac Remy</a>
+          <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="sr-only">Toggle navigation</span>
+            <span class="icon-bar top-bar"></span>
+            <span class="icon-bar middle-bar"></span>
+            <span class="icon-bar bottom-bar"></span>
+          </button>
+          <div class="collapse navbar-collapse text-right" id="navbarNav">
+            <ul class="navbar-nav ml-auto flex-nowrap">
+              <li class="nav-item ">
+                <a class="nav-link" href="/">about</a>
+              </li>
+              <li class="nav-item active">
+                <a class="nav-link" href="/blog/">blog
+                  <span class="sr-only">(current)</span>
+                </a>
+              </li>
+              <li class="nav-item ">
+                <a class="nav-link" href="/publications/">publications</a>
+              </li>
+              <li class="toggle-container">
+                <button id="light-toggle" title="Toggle light/dark mode" aria-label="Toggle light/dark mode">
+                  <i class="ti ti-moon-filled" id="light-toggle-dark"></i>
+                  <i class="ti ti-sun-filled" id="light-toggle-light"></i>
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <div class="container mt-5" role="main">
+      <div class="post">
+        <a class="blog-back-link" href="/blog/">&larr; Back to blog</a>
+
+        <header class="post-header blog-post-header" id="post-header" style="display:none;">
+          <h1 class="post-title" id="post-title"></h1>
+          <div class="blog-post-meta" id="post-meta"></div>
+        </header>
+
+        <article id="post-content" class="blog-content"></article>
+      </div>
+    </div>
+
+    <footer class="fixed-bottom" role="contentinfo">
+      <div class="container mt-0">
+        © Copyright 2026 Isaac Remy. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>.
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+    <script src="/assets/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/mdbootstrap@4.20.0/js/mdb.min.js" integrity="sha256-NdbiivsvWt7VYCt6hYNT3h/th9vSTL4EDWeGs5SN3DA=" crossorigin="anonymous"></script>
+    <script defer src="/blog/blog.js?v=20261208b"></script>
+    <script>
+      window.addEventListener('DOMContentLoaded', async () => {
+        const params = new URLSearchParams(window.location.search);
+        const slug = (params.get('p') || '').trim();
+        const headerEl = document.getElementById('post-header');
+        const titleEl = document.getElementById('post-title');
+        const metaEl = document.getElementById('post-meta');
+        const contentEl = document.getElementById('post-content');
+
+        if (!slug || !/^[a-zA-Z0-9_-]+$/.test(slug)) {
+          contentEl.innerHTML = '<div class="blog-error">Post not specified. <a href="/blog/">Return to blog</a>.</div>';
+          return;
+        }
+
+        try {
+          const res = await fetch('/blog/posts/' + encodeURIComponent(slug) + '.md', { cache: 'no-cache' });
+          if (!res.ok) {
+            contentEl.innerHTML = '<div class="blog-error">Post not found. <a href="/blog/">Return to blog</a>.</div>';
+            return;
+          }
+          const raw = await res.text();
+          const parsed = await BlogEngine.renderPostInto(contentEl, raw, { mediaBase: '/blog/' });
+
+          document.title = (parsed.meta.title || slug) + ' | Isaac Remy';
+          titleEl.textContent = parsed.meta.title || slug;
+          const dateStr = BlogEngine.formatDate(parsed.meta.date);
+          const tagsHtml = (parsed.meta.tags || [])
+            .map((t) => '<span class="blog-tag">' + BlogEngine.escapeHtml(t) + '</span>')
+            .join('');
+          metaEl.innerHTML =
+            (dateStr ? '<time datetime="' + BlogEngine.escapeHtml(parsed.meta.date) + '">' + BlogEngine.escapeHtml(dateStr) + '</time>' : '') +
+            tagsHtml;
+          headerEl.style.display = '';
+        } catch (err) {
+          console.error(err);
+          contentEl.innerHTML = '<div class="blog-error">Could not render this post.</div>';
+        }
+      });
+    </script>
+  </body>
+</html>
