@@ -26,7 +26,7 @@
     <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap">
     <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light">
     <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%F0%9F%A7%A9&lt;/text&gt;&lt;/svg&gt;">
-    <link rel="stylesheet" href="/assets/css/main.css?d41d8cd98f00b204e9800998ecf8427e">
+    <link rel="stylesheet" href="/assets/css/main.css?v=20261208">
     <link rel="canonical" href="https://isremy.github.io/publications/">
     <script src="/assets/js/theme.js?9a0c749ec5240d9cda97bc72359a72c0"></script>
     <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark">
@@ -77,13 +77,20 @@
           <p class="post-description">Selected peer-reviewed publications and preprints. See also <a href="https://scholar.google.com/citations?user=JtyGeZ8AAAAJ&amp;hl=en" rel="noopener" target="_blank">Google Scholar</a>.</p>
         </header>
         <article>
+          <!-- ================================================================
+               Publication Venue Badge Color Convention (see assets/css/main.css & AGENTS.md):
+                 - badge-conference : Teal   (#0e7c86) — Conferences (ACC, ICRA, RSS, CoRL, etc.)
+                 - badge-journal    : Purple (#7b2cbf) — Journals (RA-L, TRO, IJRR, etc.)
+                 - badge-preprint   : Green  (#2e7d32) — arXiv / Preprints
+                 - badge-workshop   : Orange (#bf5000) — Workshops (NeurIPS FMDM, etc.)
+               ================================================================ -->
           <div class="publications">
             <h2 class="bibliography">2025</h2>
             <ol class="bibliography">
               <li>
                 <div class="row">
                   <div class="col-sm-3 abbr">
-                    <abbr class="badge rounded w-100" style="background-color:#009f36">
+                    <abbr class="badge rounded w-100 badge-conference">
                       <a href="https://acc2025.a2c2.org/" rel="noopener" target="_blank">ACC</a>
                     </abbr>
                     <figure class="mb-0">
@@ -125,9 +132,14 @@
               <li>
                 <div class="row">
                   <div class="col-sm-3 abbr">
-                    <abbr class="badge rounded w-100" style="background-color:#009f36">
+                    <abbr class="badge rounded w-100 badge-workshop">
                       <div>NeurIPS FMDM</div>
                     </abbr>
+                    <figure class="mb-0">
+                      <a href="https://openreview.net/pdf?id=YVZ03XsMfg" rel="noopener" target="_blank" aria-label="Semantically-Driven Object Search paper PDF">
+                        <img src="/assets/img/publication_preview/neurips_fmdm_2023.webp" class="preview z-depth-1 rounded w-100" alt="Partially observed 3D scene graph and language embedding space for semantic object search" loading="lazy">
+                      </a>
+                    </figure>
                   </div>
                   <div id="remy2023scenegraph" class="col-sm-9">
                     <div class="title">Semantically-Driven Object Search Using Partially Observed 3D Scene Graphs</div>
@@ -155,9 +167,14 @@
               <li>
                 <div class="row">
                   <div class="col-sm-3 abbr">
-                    <abbr class="badge rounded w-100" style="background-color:#009f36">
+                    <abbr class="badge rounded w-100 badge-preprint">
                       <div>arXiv Preprint</div>
                     </abbr>
+                    <figure class="mb-0">
+                      <a href="https://arxiv.org/pdf/2309.13216" rel="noopener" target="_blank" aria-label="MISFIT-V paper PDF">
+                        <img src="/assets/img/publication_preview/misfitv_2023.webp" class="preview z-depth-1 rounded w-100" alt="MISFIT-V thermal and visual image fusion with cross-attention heatmaps" loading="lazy">
+                      </a>
+                    </figure>
                   </div>
                   <div id="chauhan2023misfitv" class="col-sm-9">
                     <div class="title">MISFIT-V: Misaligned Image Synthesis and Fusion using Information from Thermal and Visual</div>
